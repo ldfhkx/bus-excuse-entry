@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print the bus driver's one-sentence excuse and save a copy."""
+"""Print the bus's one-sentence excuse and save an identical copy."""
 
 import os
 import sys
