@@ -16,4 +16,6 @@ inside the directory named by `$MAKEFUN_OUTPUT_DIR` (default
 python3 main.py
 ```
 
-No dependencies beyond the Python 3 standard library.
+No dependencies beyond the Python 3 standard library. The printed
+text has no trailing newline, and the saved `entry.txt` matches it
+byte for byte.
